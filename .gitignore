@@ -1,0 +1,8 @@
+# Obsidian'ın kişisel arayüz durumu (açık sekmeler, son açılan dosyalar)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
