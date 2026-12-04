@@ -36,6 +36,17 @@ Claude ile yaptığım çalışmalardan (20–26 Kasım 2026) ve "Sıfırdan Yap
 20. [[Gradyan ve Piksel Duyarlılığı]]: backpropagation, saliency map
 21. [[Adversarial Örnekler]]: FGSM, hava savunma bağlantısı
 
+## 📁 05 Machine Learning
+OpenSera ML kursu notları → [[00 Machine Learning - Ana Sayfa]]
+22. [[Supervised Learning]]: doğru cevaplardan öğrenmek
+23. [[Regression]] ve [[Classification]]: sayı mı, kategori mi?
+24. [[Model Nasıl Öğrenir]]: cost function, gradient descent, overfitting
+
+## 📁 06 Kütüphanesiz CNN
+Esra Hoca'nın görevi: kütüphane kullanmadan CNN yazıp MNIST'te eğitmek → [[00 Kütüphanesiz CNN - Ana Sayfa]] (yol haritası burada)
+25. [[01 MNIST Nedir]]: el yazısı rakam veri seti, 70.000 resim, 28×28
+26. [[02 MNIST Dosyalarını Okumak]]: IDX formatı, başlık, big-endian, etiket dosyası
+
 ## Sıradaki adımlar
 **OpenCV pratik**
 - [ ] Telefonla iki açıdan çekilen bir fotoğrafı ORB + homografi ile hizalamak
@@ -55,7 +66,7 @@ Claude ile yaptığım çalışmalardan (20–26 Kasım 2026) ve "Sıfırdan Yap
 - [ ] (Zor) `conv2d_im2col`'un geri yayılımını (backward) elle yaz, `torch.autograd.grad` ile karşılaştır. İpucu: im2col'un gradyanı col2im, üst üste binen pencereler toplanmalı.
 
 **Teori**
-- [ ] Backpropagation: ağ ağırlıkları nasıl öğreniyor?
+- [ ] Backpropagation: ağ ağırlıkları nasıl öğreniyor? → [[00 Kütüphanesiz CNN - Ana Sayfa]] 2. adım
 - [ ] LeNet-5 → ResNet → YOLO mimarisi (kursta sıradaki ders: "CNN'ler: LeNet'ten ResNet'e")
 - [ ] Hocaya sor: "Modelimiz adversarial saldırılara karşı ne kadar dayanıklı?"
 
