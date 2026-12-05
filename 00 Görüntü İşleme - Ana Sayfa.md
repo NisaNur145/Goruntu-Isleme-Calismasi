@@ -41,11 +41,15 @@ OpenSera ML kursu notları → [[00 Machine Learning - Ana Sayfa]]
 22. [[Supervised Learning]]: doğru cevaplardan öğrenmek
 23. [[Regression]] ve [[Classification]]: sayı mı, kategori mi?
 24. [[Model Nasıl Öğrenir]]: cost function, gradient descent, overfitting
+- Unsupervised learning ve Linear Regression: ML ana sayfasında
 
 ## 📁 06 Kütüphanesiz CNN
 Esra Hoca'nın görevi: kütüphane kullanmadan CNN yazıp MNIST'te eğitmek → [[00 Kütüphanesiz CNN - Ana Sayfa]] (yol haritası burada)
 25. [[01 MNIST Nedir]]: el yazısı rakam veri seti, 70.000 resim, 28×28
 26. [[02 MNIST Dosyalarını Okumak]]: IDX formatı, başlık, big-endian, etiket dosyası
+
+## 📁 07 YOLOv11
+Görüntü işleme ekibiyle BTK Akademi "YOLOv11 ile Bilgisayarlı Görü Pratikleri" kursu → [[00 YOLOv11 - Ana Sayfa]]
 
 ## Sıradaki adımlar
 **OpenCV pratik**

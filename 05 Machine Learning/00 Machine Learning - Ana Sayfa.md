@@ -13,9 +13,17 @@ OpenSera Machine Learning kursundan ve Claude ile konuşmalarımdan çıkan notl
 3. [[Classification]]: kategori tahmini, kanser tespiti örneği
 4. [[Model Nasıl Öğrenir]]: parametreler, cost function, gradient descent, overfitting
 
+## 📁 02 Unsupervised Learning
+5. [[Unsupervised Learning]]: etiketsiz veride yapı bulmak, supervised ile karşılaştırma
+6. [[Clustering]]: benzer noktaları gruplamak
+7. [[Anomaly Detection]]: alışılmadık noktaları bulmak
+8. [[Dimensionality Reduction]]: veriyi daha az sayıyla ifade etmek
+
+## 📁 03 Linear Regression
+9. [[Terminoloji ve Notasyon]]: training set, x / y, m, $x^{(i)}$, ŷ
+10. [[Linear Regression]]: $f_{w,b}(x) = wx + b$, parametreler w ve b, univariate
+
 ## Sıradaki konular
-- [ ] Unsupervised learning
-- [ ] Linear regression (detaylı)
 - [ ] Cost function ve gradient descent (detaylı)
 
 ## Görüntü işlemeyle bağlantılar
