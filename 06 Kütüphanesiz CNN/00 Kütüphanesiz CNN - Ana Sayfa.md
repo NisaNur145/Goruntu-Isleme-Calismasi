@@ -15,6 +15,7 @@ oluşturma: 2026-12-04
 ## Notlar (okuma sırası)
 1. [[01 MNIST Nedir]]: veri seti, nereden çıktı, neden herkes onunla başlıyor
 2. [[02 MNIST Dosyalarını Okumak]]: IDX formatı, başlık, big-endian, etiket dosyası
+3. [[03 İleri Yön, Softmax ve Kayıp]]: tek katmanlı ağ, broadcasting, softmax, cross-entropy
 
 ## Elimdekiler ve eksikler
 | Konu | Durum |
@@ -35,7 +36,9 @@ oluşturma: 2026-12-04
 - [x] `frombuffer` + `reshape` → `(60000, 28, 28)`, ilk resmi çizdir → **5** ✓
 - [x] İlk 10 resmi etiketleriyle yan yana göster → `5 0 4 1 9 2 1 3 1 4` hepsi eşleşti ✓
 - [x] **1. MNIST'i oku ✅ (4 Aralık):** `mnist_oku(resim_dosyasi, etiket_dosyasi)` fonksiyonu, 0–1 normalleştirme → eğitim `(60000, 28, 28)`, test `(10000, 28, 28)`
-- [ ] **2. Önce MLP (sadece FC):** 784 → 128 → 10. Forward, softmax + cross-entropy, backward, SGD. Hedef ≈ %97
+- [x] **2a. Tek katmanlı ağ (784 → 10), ileri yön (6 Aralık):** puanlar, softmax, cross-entropy → rastgele ağ: doğruluk %5.2, kayıp 2.315 (beklenen ≈ 2.30 ✓)
+- [ ] **2b. Tek katmanlı ağı eğit:** gradyan, ağırlık güncelleme, eğitim döngüsü (hedef > %90)
+- [ ] **2c. Gizli katman ekle (MLP):** 784 → 128 → 10. Forward, softmax + cross-entropy, backward, SGD. Hedef ≈ %97
 - [ ] **3. Gradyan kontrolü (gradient check):** her ağırlığı biraz oynat, sayısal gradyanı backprop'unkiyle karşılaştır
 - [ ] **4. CNN katmanları (ileri + geri):** konvolüsyon (önce döngüyle, sonra im2col), ReLU, max pooling. Her katmandan sonra yine gradyan kontrolü
 - [ ] **5. Küçük mimari:** `28×28 → Conv(8, 3×3) → ReLU → MaxPool 2×2 → Flatten → FC(10) → Softmax` (hedef ≈ %98)
