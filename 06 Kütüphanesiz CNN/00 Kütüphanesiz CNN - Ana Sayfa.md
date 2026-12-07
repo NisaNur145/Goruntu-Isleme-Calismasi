@@ -16,6 +16,7 @@ oluşturma: 2026-12-04
 1. [[01 MNIST Nedir]]: veri seti, nereden çıktı, neden herkes onunla başlıyor
 2. [[02 MNIST Dosyalarını Okumak]]: IDX formatı, başlık, big-endian, etiket dosyası
 3. [[03 İleri Yön, Softmax ve Kayıp]]: tek katmanlı ağ, broadcasting, softmax, cross-entropy
+4. [[04 Öğrenme - Gradient Descent]]: one-hot, hata sinyali, dW, eğitim döngüsü, ağırlık şablonları
 
 ## Elimdekiler ve eksikler
 | Konu | Durum |
@@ -24,7 +25,8 @@ oluşturma: 2026-12-04
 | Konvolüsyon, kernel, stride / padding | ✅ [[Konvolüsyon Katmanı]], [[im2col]] |
 | ReLU, pooling, flatten, FC, softmax | ✅ [[CNN Katmanları]] |
 | Gradyan fikri | 🟡 [[Gradyan ve Piksel Duyarlılığı]], [[Model Nasıl Öğrenir]] |
-| Kayıp fonksiyonu (cross-entropy) | ❌ |
+| Kayıp fonksiyonu (cross-entropy) | ✅ [[03 İleri Yön, Softmax ve Kayıp]] |
+| Gradient descent, eğitim döngüsü | ✅ [[04 Öğrenme - Gradient Descent]] (tek katman) |
 | **Backpropagation (zincir kuralı)** | ❌ en önemli eksik |
 | Her katmanın geri yönü (backward) | ❌ |
 | Eğitim döngüsü (mini-batch, SGD, öğrenme oranı) | ❌ |
@@ -37,7 +39,7 @@ oluşturma: 2026-12-04
 - [x] İlk 10 resmi etiketleriyle yan yana göster → `5 0 4 1 9 2 1 3 1 4` hepsi eşleşti ✓
 - [x] **1. MNIST'i oku ✅ (4 Aralık):** `mnist_oku(resim_dosyasi, etiket_dosyasi)` fonksiyonu, 0–1 normalleştirme → eğitim `(60000, 28, 28)`, test `(10000, 28, 28)`
 - [x] **2a. Tek katmanlı ağ (784 → 10), ileri yön (6 Aralık):** puanlar, softmax, cross-entropy → rastgele ağ: doğruluk %5.2, kayıp 2.315 (beklenen ≈ 2.30 ✓)
-- [ ] **2b. Tek katmanlı ağı eğit:** gradyan, ağırlık güncelleme, eğitim döngüsü (hedef > %90)
+- [x] **2b. Tek katmanlı ağı eğit ✅ (7 Aralık):** gradyan, güncelleme, döngü → 100 adım: eğitim %89.3, **test %90.1**
 - [ ] **2c. Gizli katman ekle (MLP):** 784 → 128 → 10. Forward, softmax + cross-entropy, backward, SGD. Hedef ≈ %97
 - [ ] **3. Gradyan kontrolü (gradient check):** her ağırlığı biraz oynat, sayısal gradyanı backprop'unkiyle karşılaştır
 - [ ] **4. CNN katmanları (ileri + geri):** konvolüsyon (önce döngüyle, sonra im2col), ReLU, max pooling. Her katmandan sonra yine gradyan kontrolü
