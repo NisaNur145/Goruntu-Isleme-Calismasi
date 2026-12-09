@@ -26,6 +26,10 @@ Claude ile yaptığım çalışmalardan (20–26 Kasım 2026) ve "Sıfırdan Yap
 12. [[Kenar Tespiti]]: Sobel, Laplacian, Canny
 13. [[OpenCV Video İşlemleri]]: VideoCapture, VideoWriter, kamera filtre kodu
 14. [[Özellik Eşleme ve Homografi]]: ORB, Hamming, RANSAC, warpPerspective (OpenCV Bootcamp)
+    - [[Panorama Oluşturma]]: homografinin uygulaması, `cv2.Stitcher`, elle iki resmi birleştirme
+    - [[HDR Görüntüleme]]: farklı pozlamaları birleştirmek, CRF, tonemapping
+    - [[Nesne Takibi]]: tracker'lar (CSRT, KCF, MOSSE...), tespit vs takip, Colab kurulum hatası
+    - [[DNN ile Yüz Tespiti]]: `cv2.dnn`, SSD modeli, `blobFromImage`, çıktıyı okumak
 
 ## 📁 04 Yapay Zeka
 15. [[Konvolüsyon Katmanı]]: neden FC değil, çok kanallı giriş, parametre sayısı, sıfırdan NumPy kodu, `nn.Conv2d`
