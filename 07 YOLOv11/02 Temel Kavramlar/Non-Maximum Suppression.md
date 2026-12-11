@@ -75,7 +75,7 @@ results = model.predict("resim.jpg", conf=0.25, iou=0.45)
 Bu değerler test görüntülerine göre ayarlanabilir.
 
 > [!warning] Varsayılan değer farkı
-> Güncel Ultralytics dokümantasyonunda `predict` için `iou` varsayılanı **0.7** olarak geçiyor. 0.45 eski YOLOv5'in değeri. Kendi kurulumunda dokümana bakıp kontrol et.
+> Varsayılanlar sürümden sürüme değişiyor. Aralık 2026 dokümanına göre: `predict` → `conf` 0.25, `iou` **0.5**; `val` → `conf` 0.001, `iou` **0.7** ([[Tahmin Ayarları]], [[Doğrulama Ayarları]]). Slayttaki 0.45 eski bir değer. Kendi kurulumunda dokümana bakıp kontrol et.
 
 ### Eşikleri değiştirince ne olur?
 | | Düşürürsen | Yükseltirsen |

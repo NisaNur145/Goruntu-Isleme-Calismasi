@@ -15,7 +15,7 @@ Kurs: btkakademi.gov.tr → YOLOv11 ile Bilgisayarlı Görü Pratikleri
 **Hedef bölümler**
 - [x] **1. Giriş** (2/2)
 - [x] **2. Temel Kavramlar** (9/9) ✅ 5 Aralık
-- [ ] **3. Veri Kaynakları ve Dökümantasyonlar** (0/8)
+- [ ] **3. Veri Kaynakları ve Dökümantasyonlar** (7/8)
 - [ ] **4. Kurulum ve Konfigürasyon Ayarları** (0/7)
 
 İlk 4 bölüm toplam **~3,5 saat** video.
@@ -46,8 +46,13 @@ Yeni bilgi yok, daha önce gördüğüm konular. (Farklı bir şey çıkarsa bur
 - [[Overfitting ve Underfitting]]: ezberleme vs eksik öğrenme, train/val loss, `patience`, model boyutları
 
 ## 📁 03 Veri Kaynakları ve Dökümantasyonlar
+- [[Eğitim Ayarları]]: Ultralytics `train` parametreleri (epochs, batch, lr0, freeze...) ve augmentation ayarları
+- [[Doğrulama Ayarları]]: `val` modu, precision / recall / mAP50 / mAP50-95, val parametreleri
+- [[Tahmin Ayarları]]: `predict` modu, girdi kaynakları, `Results` / `Boxes` nesneleri
+- [[Dışa Aktarma Ayarları]]: `export` modu, ONNX / TensorRT / TFLite... formatları
 
 ## 📁 04 Kurulum ve Konfigürasyon Ayarları
+- [[Yerel Kurulum (venv ve GPU)]]: Anaconda yerine venv, GPU'lu PyTorch, doğrulama adımları
 > Kurulumda karşılaştığım hataları ve çözümlerini buraya not et → ekipteki diğerlerinin de işine yarar.
 
 ## Bağlantılar
