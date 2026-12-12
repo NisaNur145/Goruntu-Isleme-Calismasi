@@ -62,7 +62,7 @@ blob = cv2.dnn.blobFromImage(frame, 1.0, (300, 300), mean, swapRB=False, crop=Fa
 net.setInput(blob)
 detections = net.forward()
 ```
-`blobFromImage` modele vermeden önceki **bütün ön işlemi** tek satırda yapıyor:
+`blobFromImage` modele vermeden önceki **bütün ön işlemi** tek satırda yapıyor ([[Blob|blob nedir?]]):
 | Parametre | Yaptığı |
 |---|---|
 | `1.0` | Ölçek (piksellerle çarp; burada değiştirme) |

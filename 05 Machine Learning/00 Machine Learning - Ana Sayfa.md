@@ -22,9 +22,10 @@ OpenSera Machine Learning kursundan ve Claude ile konuşmalarımdan çıkan notl
 ## 📁 03 Linear Regression
 9. [[Terminoloji ve Notasyon]]: training set, x / y, m, $x^{(i)}$, ŷ
 10. [[Linear Regression]]: $f_{w,b}(x) = wx + b$, parametreler w ve b, univariate
+11. [[Cost Function]]: squared error, J(w,b), 2D eğri → 3D kase → kontur grafiği
 
 ## Sıradaki konular
-- [ ] Cost function ve gradient descent (detaylı)
+- [ ] Gradient descent (detaylı)
 
 ## Görüntü işlemeyle bağlantılar
 - [[Eğitim ve Çıkarım]]: eğitimde ağırlıklar değişir, kullanımda değişmez

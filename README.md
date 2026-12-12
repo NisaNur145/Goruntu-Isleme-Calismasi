@@ -38,6 +38,8 @@ Klasörler önerilen okuma sırasında. Başlangıç noktası: [00 Görüntü İ
 | [HDR Görüntüleme](<03 OpenCV/HDR Görüntüleme.md>) | Farklı pozlamaları birleştirmek, CRF, tonemapping |
 | [Nesne Takibi](<03 OpenCV/Nesne Takibi.md>) | OpenCV tracker'ları, tespit ile takip farkı |
 | [DNN ile Yüz Tespiti](<03 OpenCV/DNN ile Yüz Tespiti.md>) | `cv2.dnn` ile hazır SSD modeli çalıştırmak |
+| [DNN ile Nesne Tespiti](<03 OpenCV/DNN ile Nesne Tespiti.md>) | TensorFlow SSD-MobileNet ile 80 COCO sınıfını tespit |
+| [Poz Tahmini (OpenPose)](<03 OpenCV/Poz Tahmini (OpenPose).md>) | Eklem noktaları ve iskelet çıkarma |
 
 ### 📁 04 Yapay Zeka
 | Not | Konu |

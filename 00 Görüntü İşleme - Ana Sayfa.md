@@ -30,6 +30,9 @@ Claude ile yaptığım çalışmalardan (20–26 Kasım 2026) ve "Sıfırdan Yap
     - [[HDR Görüntüleme]]: farklı pozlamaları birleştirmek, CRF, tonemapping
     - [[Nesne Takibi]]: tracker'lar (CSRT, KCF, MOSSE...), tespit vs takip, Colab kurulum hatası
     - [[DNN ile Yüz Tespiti]]: `cv2.dnn`, SSD modeli, `blobFromImage`, çıktıyı okumak
+    - [[DNN ile Nesne Tespiti]]: TensorFlow SSD-MobileNet, 80 COCO sınıfı, yanlış alarm örneği
+    - [[Blob]]: modele hazır 4 boyutlu görüntü, `blobFromImage` ne yapar
+    - [[Poz Tahmini (OpenPose)]]: 15 eklem noktası, olasılık haritaları, iskelet çizimi (OpenCV Bootcamp son ders)
 
 ## 📁 04 Yapay Zeka
 15. [[Konvolüsyon Katmanı]]: neden FC değil, çok kanallı giriş, parametre sayısı, sıfırdan NumPy kodu, `nn.Conv2d`
